@@ -1,0 +1,9 @@
+{
+  "name": "yt-downloader-preset-cli",
+  "version": "2026.12.12",
+  "type": "module",
+  "description": "Zero-dependency yt-dlp command planner for 4K video, MP3 audio, and playlist queues",
+  "bin": {
+    "yt-preset": "./src/formatSelector.mjs"
+  }
+}
